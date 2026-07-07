@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import sys; print\\(sys.executable\\)\")",
+      "Bash(venv/bin/python3 *)",
+      "Bash(lsof *)",
+      "Bash(kill 2349 2355)"
+    ]
+  }
+}
